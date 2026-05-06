@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<newsItem xmlns="http://iptc.org/std/nar/2006-10-01/">
+  <contentMeta>
+    <slugline>Store Forward Segment</slugline>
+    <contentCreated>2026-05-02T01:02:03Z</contentCreated>
+    <description role="luRole:type">storeandforward</description>
+    <description role="luRole:storyID">STORY999</description>
+    <description role="luRole:unitInformation">{'name': 'UnitB', 'type': 'van', 'alias': 'UB', 'bossID': 'BOSS2'}</description>
+    <description role="luRole:channel">{'name': 'Ch2', 'bossID': 'CB2'}</description>
+  </contentMeta>
+  <contentSet>
+    <remoteContent duration="120" videocodec="hevc" width="3840" height="2160" framerate="25" HDR="true" colorspace="bt2020" />
+  </contentSet>
+</newsItem>

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liveu-ingest-delivery"
+version = "0.1.0"
+description = "Monitor LiveU Ingest recordings, remux, rename, and upload via FTP"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "watchdog>=4.0.0",
+  "PyYAML>=6.0.1",
+  "rich>=13.7.1",
+  "questionary>=2.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[project.scripts]
+liveu-ingest-delivery = "liveu_ingest_delivery.cli:main"
+
+[tool.setuptools]
+packages = ["liveu_ingest_delivery"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

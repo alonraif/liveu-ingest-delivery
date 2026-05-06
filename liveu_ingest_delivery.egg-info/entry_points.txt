@@ -1,0 +1,2 @@
+[console_scripts]
+liveu-ingest-delivery = liveu_ingest_delivery.cli:main

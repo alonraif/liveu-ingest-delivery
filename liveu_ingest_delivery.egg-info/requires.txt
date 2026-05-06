@@ -1,0 +1,7 @@
+watchdog>=4.0.0
+PyYAML>=6.0.1
+rich>=13.7.1
+questionary>=2.0.1
+
+[dev]
+pytest>=8.2.0

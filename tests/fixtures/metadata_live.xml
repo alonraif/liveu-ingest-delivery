@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<newsItem xmlns="http://iptc.org/std/nar/2006-10-01/">
+  <contentMeta>
+    <slugline>Breaking News Live</slugline>
+    <contentCreated>2026-05-01T12:34:56Z</contentCreated>
+    <description role="luRole:type">live</description>
+    <description role="luRole:storyID">STORY123</description>
+    <description role="luRole:unitInformation">{'name': 'UnitA', 'type': 'field', 'alias': 'UA', 'bossID': 'BOSS1'}</description>
+    <description role="luRole:channel">{'name': 'Ch1', 'bossID': 'CB1'}</description>
+  </contentMeta>
+  <contentSet>
+    <remoteContent duration="60" videocodec="h264" width="1920" height="1080" framerate="50" HDR="false" colorspace="bt709" />
+  </contentSet>
+</newsItem>

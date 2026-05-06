@@ -1,0 +1,12 @@
+services:
+  liveu-ingest-delivery:
+    build: .
+    container_name: liveu-ingest-delivery
+    restart: unless-stopped
+    environment:
+      - FTP_PASSWORD=${FTP_PASSWORD:-}
+    volumes:
+      - /storage/liveu/ingest/output:/storage/liveu/ingest/output:ro
+      - ./config:/config
+      - ./work:/work
+    command: ["run"]
